@@ -1,0 +1,37 @@
+Screenshot Automation Tool
+
+Programming Language: Python 3.10+
+Frontend: Tkinter Desktop GUI
+Screenshot Engine: PyAutoGUI
+Image Processing: Pillow
+Platforms: Windows, macOS, Linux
+
+Software features
+- Instant screenshots: Capture your screen with one click.
+- Automatic screenshots: Capture at configurable intervals.
+- Delayed capture: Set a countdown before taking a screenshot.
+- Region capture: Capture a selected rectangular screen area.
+- Multiple formats: Save screenshots as PNG or JPEG.
+- Image quality settings: Configure JPEG compression.
+- Automatic filenames: Generate timestamp-based filenames.
+- Output management: Choose the destination folder.
+- Screenshot gallery: Browse previously captured screenshots.
+- Image preview: View selected screenshots inside the application.
+- Activity log: Track screenshot operations and errors.
+- Start/stop controls: Control automated screenshot capture.
+
+
+How to install and run
+Step 1: Download and extract the ZIP file.
+Step 2: Open the extracted project folder in VS Code or a terminal.
+Step 3: Install the required libraries:
+Bash
+python -m pip install -r requirements.txt
+
+Step 4: Launch the application:
+Bash
+python screenshot_automation_tool.py
+
+Step 5: Select the screenshot format, output folder, and capture area.
+Step 6: Click Capture Once for a single screenshot or Start Automatic Capture for repeated captures.
+Step 7: Use Stop Automatic Capture to stop the process. Browse saved screenshots and export your session log.
